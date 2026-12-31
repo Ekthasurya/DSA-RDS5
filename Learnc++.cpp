@@ -7,7 +7,10 @@ int main(){
     freopen("output.txt", "w", stdout);
 #endif
 
-    std::cout << "Hey Surya";
+    for(int i=0;i<1000000000;i++){
+        std::cout << "I am gay";
+    }
+    
     return 0;
 }
  
